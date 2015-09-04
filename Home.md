@@ -7,8 +7,8 @@ Currently the VObj's GUI is comprised of a toolbar with action buttons, a centra
 ![alt_tag](https://raw.githubusercontent.com/FNNDSC/viewerjs/master/doc/images/viewer1.jpg)
 
 User interactive actions can be independently generated on each 3D neuroimage volume in the visualization square. Here is the correspondence between the possible interactive actions and peripheral device controls:
-* **Cross-sectional slice navigation:** With the focus on a specific volume roll the mouse wheel.
-* **Pointing at a specific image location:** With the mouse over a specific volume press the SHIFT key and move the mouse to the desired location. The blue pointer will also show up in the collaborator's in a realtime collaboration session. The blue pointer disappears when the user navigates to a different image slice. 
+* **Cross-sectional slice navigation:** With the focus on a specific volume then roll the mouse wheel.
+* **Pointing at a specific image location:** With the mouse over a specific volume press the SHIFT key and then move the mouse to the desired location. The depicted blue pointer will also show up in the collaborator's visualization during a realtime collaboration session. The blue pointer disappears when the user navigates to a different image slice. 
 * **Vertical image flipping:** With the focus on a specific volume press the Q key. Alternatively press the CTRL key and drag the mouse in the vertical direction.
 * **Horizontal image flipping:** With the mouse over a specific volume press the W key. Alternatively press the CTRL key and drag the mouse in the horizontal direction.
 * **Window leveling:** With the mouse over a specific volume and the left mouse button pressed slowly move the mouse a short distance. **Note: moving the mouse faster or a longer distance will then trigger the dragging of the volume towards the thumbnails bar.** 
